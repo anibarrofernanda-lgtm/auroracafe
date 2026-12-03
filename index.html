@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Café - Menú</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="nav-bar">
+            <a href="#inicio" class="nav-link">Inicio</a>
+            <a href="#menu" class="nav-link">Nuestro Menú</a>
+            <a href="#contacto" class="nav-link">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>Aurora Café</h1>
+            <p>Un rincón cálido para tus sentidos</p>
+            <button class="btn-primary">Ver Carta</button>
+            <button id="special-btn" class="btn-primary">Promoción de Hoy</button>
+        </div>
+    </section>
+
+    <main id="menu" class="menu-container">
+        <section class="categories">
+            <h2>Categorías</h2>
+            <ul class="category-list">
+                <li data-target="todos">Todos</li>
+                <li data-target="cafes">Cafés Especiales</li>
+                <li data-target="pasteleria">Pastelería</li>
+                <li data-target="salados">Salados</li>
+                <li data-target="jugos">Jugos Naturales</li>
+            </ul>
+        </section>
+
+        <section class="product-gallery">
+            
+            <article class="product-card" data-category="cafes">
+                <span class="badge badge-sale">¡Oferta!</span>
+                <div class="product-info">
+                    <h3>Espresso Doble</h3>
+                    <p>Intenso y aromático, ideal para empezar el día.</p>
+                    <span class="price">$2.500</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="pasteleria">
+                <span class="badge badge-online">Exclusivo Web</span>
+                <div class="product-info">
+                    <h3>Croissant de Almendras</h3>
+                    <p>Hojaldre crujiente relleno de crema de almendras.</p>
+                    <span class="price">$3.100</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="salados">
+                <div class="product-info">
+                    <h3>Avocado Toast</h3>
+                    <p>Pan de masa madre, palta fresca y huevo poché.</p>
+                    <span class="price">$4.200</span>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="cafes">
+                <div class="product-info">
+                    <h3>Capuccino Premium</h3>
+                    <p>Espresso, leche vaporizada y un toque de cacao.</p>
+                    <span class="price">$2.900</span>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
